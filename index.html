@@ -4,16 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>To Do List - Jo</title>
-
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- CSS External -->
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="bg-[url('https://images.pexels.com/photos/35002218/pexels-photo-35002218.jpeg')] bg-cover flex justify-center grid h-screen content-center gap-4">
     <!-- Header Content -->
-     <header>   </header>
+     <header> 
+        <h1 class="text-white text-4xl font-bold text-center">To Do List Website - Jo</h1>
+    </header>
 
     <!-- Main Content -->
-     <main>   </main>
+     <main class="bg-white p-6 rounded-lg shadow-lg w-128">   
+        <section>
+            <form id="todo-form" class="flex gap-4 mb-4">
+                <input class="border border-gray-300 rounded px-4 py-2 w-full" type="text" id="todo-input" placeholder="Enter a new task" required> 
+                <input class="border border-gray-300 rounded px-4 py-2 w-full" type="date" id="todo-date" required>
+                <button OnClick="addTodo()" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded" type="button">+ </button>
+            </form>
+            <div class="flex flex-row gap-4 w-full justify-between">
+                <button class="bg-blue-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded" type="submit">Filter</button>
+                <button OnClick="deleteAllTodos()" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded" type="submit">Delete All -</button>
+            </div>
+            <table class="table-auto w-full mt-4">
+                <thead>
+                    <tr>
+                        <th class="border border-gray-300 px-4 py-2">Task</th>
+                        <th class="border border-gray-300 px-4 py-2">Date</th>
+                        <th class="border border-gray-300 px-4 py-2">Status</th>
+                        <th class="border border-gray-300 px-4 py-2">Actions</th>
+                    </tr>
+                </thead>
+                <tbody class="pt-2" id="todo-list">
+                    <tr>
+                        <td class="border border-gray-300 px-4 py-2 text-center" colspan="4" >Belom ada data</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+            
+     </main>
 
     <!-- Footer Content -->
      <footer>   </footer>
